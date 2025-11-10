@@ -1,0 +1,6 @@
+{
+  "status": "資料載入成功！",
+  "name": "我是joanna0529",
+  "message": "這段文字是透過 jQuery Ajax 從 data.json 檔案中非同步載入的！",
+  "tech_stack": ["Git/GitHub", "HTML5", "CSS", "JSON", "Ajax", "jQuery"]
+}
